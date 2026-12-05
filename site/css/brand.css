@@ -40,7 +40,7 @@ body{line-height:1.55}.hero.section{padding:36px 0 32px}.hero-grid{min-height:32
 /* Brandbook 1.1 — live promotion typography and separate vector art.
    Preserve the printed-banner fallback, carousel behavior and other pages. */
 .promo-slide:not(.promo-slide-printed){
-  background:var(--bg);
+  background:var(--white);
   grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);
   column-gap:clamp(24px,5vw,64px);
   padding:clamp(24px,4vw,48px);
