@@ -36,3 +36,31 @@ body{line-height:1.55}.hero.section{padding:36px 0 32px}.hero-grid{min-height:32
 .hero-art::before{display:none}
 .hero-art .technician-image{width:100%;height:auto;max-height:none;max-width:560px}
 @media(max-width:680px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-art .technician-image{width:100%;height:auto;max-width:440px}}
+
+/* Brandbook 1.1 — live promotion typography and separate vector art.
+   Preserve the printed-banner fallback, carousel behavior and other pages. */
+.promo-slide:not(.promo-slide-printed){
+  background:var(--bg);
+  grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);
+  column-gap:clamp(24px,5vw,64px);
+  padding:clamp(24px,4vw,48px);
+  min-height:340px;
+}
+.promo-slide.promo-slide-text:not(.promo-slide-printed){grid-template-columns:minmax(0,1fr)}
+.promo-slide:not(.promo-slide-printed) .promo-copy{gap:12px}
+.promo-slide:not(.promo-slide-printed) .promo-day{color:var(--muted);font-weight:500;font-size:15px}
+.promo-slide:not(.promo-slide-printed) .promo-copy h3{font-weight:700;font-size:clamp(29px,3.8vw,46px);line-height:1.13;letter-spacing:-.03em;overflow-wrap:normal}
+.promo-slide:not(.promo-slide-printed) .promo-discount{font-weight:700;color:var(--ink);background:transparent;border:1px solid var(--blue);border-radius:8px;padding:8px 14px;font-size:clamp(25px,3vw,34px);line-height:1.2}
+.promo-slide:not(.promo-slide-printed) .promo-condition{font-weight:400;color:var(--ink)}
+.promo-slide:not(.promo-slide-printed) .promo-code{color:var(--muted);font-weight:400}
+.promo-slide:not(.promo-slide-printed) .promo-code strong{font-weight:700;border:1px solid var(--line);background:var(--white);color:var(--ink)}
+.promo-slide:not(.promo-slide-printed) .promo-art{width:min(100%,360px);max-width:360px;aspect-ratio:1;object-fit:contain;background:none;border:0;border-radius:0;padding:0;box-shadow:none}
+.promo-slide:not(.promo-slide-printed) .promo-copy .button{justify-self:start}
+@media(max-width:680px){
+  .promo-slide:not(.promo-slide-printed){grid-template-columns:minmax(0,1fr);padding:20px;min-height:0;gap:12px}
+  .promo-slide:not(.promo-slide-printed) .promo-copy h3{font-size:clamp(25px,7vw,32px);overflow-wrap:anywhere}
+  .promo-slide:not(.promo-slide-printed) .promo-day{font-size:14px}
+  .promo-slide:not(.promo-slide-printed) .promo-art{width:min(76%,224px);max-width:224px}
+  .promo-slide:not(.promo-slide-printed) .promo-copy .button{justify-self:stretch}
+}
+@media(max-width:350px){.promo-slide:not(.promo-slide-printed){padding:16px}}

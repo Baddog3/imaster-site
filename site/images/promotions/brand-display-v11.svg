@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#252A32" stroke-width="3.2">
+<!-- Simplified detached display assembly and phone chassis. -->
+<path d="M87 304 220 304 281 317 146 317Z" fill="#E7F1FF" stroke="none"/>
+<g transform="rotate(12 180 180)">
+<!-- chassis behind screen -->
+<rect x="129" y="69" width="132" height="241" rx="23" fill="#D1D6DA"/>
+<rect x="129" y="63" width="126" height="241" rx="21" fill="#F5F1EA"/>
+<rect x="138" y="73" width="108" height="221" rx="13" fill="#E4E7E8" stroke-width="1.6"/>
+<path d="M149 88H235V121H149Z" fill="#BAC2C9" stroke-width="1.6"/>
+<circle cx="158" cy="99" r="6" fill="#252A32" stroke-width="1.6"/>
+<path d="M149 132H235V252H149Z" fill="#D4D9DD" stroke-width="1.6"/>
+<path d="M149 263H235V282H149Z" fill="#BAC2C9" stroke-width="1.6"/>
+<!-- flexible display cable, gently bent -->
+<path d="M122 231H151V257H177V271H138V245H122Z" fill="#B8C2CB" stroke-width="1.8"/>
+<path d="M163 263H174M163 267H174" stroke-width="1.3"/>
+<!-- display in foreground, parallel to chassis -->
+<rect x="73" y="39" width="133" height="241" rx="22" fill="#BCC5CD"/>
+<rect x="69" y="34" width="133" height="241" rx="22" fill="#252A32"/>
+<rect x="76" y="41" width="119" height="227" rx="17" fill="#E7F1FF" stroke-width="1.6"/>
+<path d="M77 195 194 83V122L77 234Z" fill="#F5F1EA" stroke="none"/>
+<path d="M77 240 194 128V150L77 262Z" fill="#D4E6F7" stroke="none"/>
+<rect x="115" y="49" width="39" height="7" rx="3.5" fill="#252A32" stroke="none"/>
+<path d="M118 258H152" stroke="#1479CC" stroke-width="3.2"/>
+<path d="M203 78V245" stroke="#1479CC" stroke-width="3.2"/>
+</g></g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#252A32" stroke-width="3.2">
+<!-- Simplified USB-C charging daughterboard, not model-specific. -->
+<path d="M66 242 262 242 298 262 102 262Z" fill="#E7F1FF" stroke="none"/>
+<g transform="translate(0 3) rotate(-13 180 180)">
+<path d="M70 150Q63 150 63 160V218L95 239H253L294 210V155L271 140H220V106H195V83H162V111H142V140H96Z" fill="#D9DDE0"/>
+<path d="M63 160 95 181H253L294 155V210L253 239H95L63 218Z" fill="#B7BEC5"/>
+<path d="M63 160 96 140H142V111H162V83H195V106H220V140H271L294 155 253 181H95Z" fill="#E5E8E9"/>
+<path d="M96 181V239M253 181V239" stroke-width="1.6"/>
+<path d="M161 84H195V105H161Z" fill="#F5F1EA"/>
+<path d="M168 89V99M175 89V99M182 89V99M189 89V99" stroke-width="1.6"/>
+<path d="M172 111V137H204V109M142 140H124L108 151M220 141H244L260 151" stroke="#828B94" stroke-width="1.6"/>
+<ellipse cx="92" cy="158" rx="8" ry="5" fill="#F5F1EA"/><ellipse cx="264" cy="157" rx="8" ry="5" fill="#F5F1EA"/>
+<rect x="141" y="146" width="22" height="13" rx="2" fill="#AEB7BF" stroke-width="1.6"/>
+<rect x="203" y="144" width="17" height="12" rx="2" fill="#AEB7BF" stroke-width="1.6"/>
+<!-- Connector shell, front opening and central tongue -->
+<path d="M118 171 136 153H221L242 172V212L224 228H137L118 211Z" fill="#F5F1EA"/>
+<path d="M118 172H242V211Q242 228 225 228H135Q118 228 118 211Z" fill="#E7F1FF"/>
+<rect x="128" y="181" width="104" height="37" rx="18.5" fill="#252A32"/>
+<rect x="140" y="195" width="80" height="10" rx="5" fill="#1479CC" stroke="none"/>
+<path d="M151 198V202M163 198V202M175 198V202M187 198V202M199 198V202M211 198V202" stroke="#F5F1EA" stroke-width="1.5"/>
+<path d="M137 153V164M221 153V164" stroke-width="1.6"/>
+</g></g></svg>

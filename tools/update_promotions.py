@@ -12,7 +12,7 @@ DESKTOP_COLUMN = "Готовый баннер для ПК"
 CODE_HINT_COLUMN = "Подпись к промокоду"
 START = "<!-- promotions:start -->"
 END = "<!-- promotions:end -->"
-SAFE_IMAGE = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]*\.(?:webp|png|jpg|jpeg|avif)", re.I)
+SAFE_IMAGE = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]*\.(?:webp|png|jpg|jpeg|avif|svg)", re.I)
 
 
 def read_slides():
